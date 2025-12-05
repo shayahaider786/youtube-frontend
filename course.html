@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="asset/css/bootstrap.css">
+    <link rel="stylesheet" href="asset/css/bootstrap.min.css">
+    <link rel="stylesheet" href="asset/css/style.css">
+    <link rel="stylesheet" href="asset/css/mediaQuery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <title>podemilia</title>
+</head>
+
+<body>
+    <!-- header section start-->
+    <section>
+        <div class="podcastPageSection">
+            <div class="container-fluid">
+                <!-- Navbar -->
+                <nav class="navbar navbar-expand-lg navbar-light">
+                    <!-- Container wrapper -->
+                    <div class="container-fluid">
+                        <!-- Toggle button -->
+                        <button class="navbar-toggler" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <div></div>
+                        <!-- Navbar brand -->
+                        <div class="podcastNav ms-5">
+                            <a class="navbar-brand" href="#"><img src="asset/images/logo.png"
+                                    class="justify-content-center" width="50%" alt="logo"></a>
+                            <h3 class="mt-4">Love to listen</h3>
+                        </div>
+                        <!-- Icons -->
+                        <div class="d-flex mt-2 justify-content-between align-items-center navNotific">
+                            <a href="#"><i class="fa-regular fa-bell me-3 "></i></a>
+                            <img src="asset/images/profilePic.png" alt="" width="50%">
+                        </div>
+                    </div>
+                    <!-- Container wrapper -->
+                </nav>
+                <!-- Navbar -->
+            </div>
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                    </div>
+                    <div class="col-md-9 mt-5">
+                        <div class="row mt-5">
+                            <div class="podNavSearchBar d-flex align-items-center mt-3" data-mdb-input-init>
+                                <input type="search" id="form1" class="form-control"
+                                    placeholder="Search with out AI powered search engine" />
+                                <div class="searchBtn">
+                                    <a href=""><i class="fa-solid fa-magnifying-glass "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- header section end -->
+
+    <!-- course section start -->
+    <section>
+        <div class="container">
+            <!-- course tab -->
+            <div class="row mt-5 pb-5">
+                <div class="courseTab">
+                    <ul class="nav nav-underline mb-3" id="pills-tab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home"
+                                aria-selected="true">All Courses</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile"
+                                aria-selected="false">Marketing</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact"
+                                aria-selected="false">Graphic Design</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact"
+                                aria-selected="false">Websites</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact"
+                                aria-selected="false">Writing</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact"
+                                aria-selected="false">Business</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact"
+                                aria-selected="false">Video & Photography</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact"
+                                aria-selected="false">Programs</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row justify-content-between mt-5">
+                <div class="col-md-4 courseBox">
+                    <img src="asset/images/courseImg1.png" width="100%" alt="courseImg1">
+                    <div class="d-flex pt-3">
+                        <a href="#">COURSE</a>
+                        <a class="ms-2" id="sellingBtb" href="#">Best Seller</a>
+                    </div>
+                    <h4 class="pt-1">Corso di Podcasting: Dalla Concepimento alla Distribuzione</h4>
+                    <div class="d-flex align-iterms-center pt-1">
+                        <i class="fa-solid fa-star pe-2 pt-1" style="color:#E95228; font-size: 15px;"></i>
+                        <label style="color: #E95228;"> 4.9 <span style="color: #B5B6BA;">(1029)</span> </label>
+                        <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                        <label style="color: #62646A;">1.3 hours</label>
+                    </div>
+                    <h5 class="pt-2">by Jon Youshaei</h5>
+                    <p>World's top marketer by Forbes, Entrepreneur and
+                        Inc Magazines; Writer for Time Magazine with
+                        best-selling e-courses.</p>
+                    <h6>$69</h6>
+                </div>
+                <div class="col-md-4 courseBox">
+                    <img src="asset/images/courseImg2.png" width="100%" alt="courseImg2">
+                    <div class="d-flex pt-3">
+                        <a href="#">COURSE</a>
+                    </div>
+                    <h4 class="pt-1">Videografia Professionale: Tecniche Avanzate di Ripresa e Montaggio</h4>
+                    <div class="d-flex align-iterms-center pt-1">
+                        <i class="fa-solid fa-star pe-2 pt-1" style="color:#E95228; font-size: 15px;"></i>
+                        <label style="color: #E95228;"> 4.9 <span style="color: #B5B6BA;">(1029)</span> </label>
+                        <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                        <label style="color: #62646A;">1.3 hours</label>
+                    </div>
+                    <h5 class="pt-2">by Rita Cidre</h5>
+                    <p>Renowned marketer, designer and storyteller with
+                        10+ years of experience.</p>
+                    <h6>$69</h6>
+                </div>
+                <div class="col-md-4 courseBox">
+                    <img src="asset/images/courseImg3.png" width="100%" alt="courseImg3">
+                    <div class="d-flex pt-3">
+                        <a href="#">COURSE</a>
+                    </div>
+                    <h4 class="pt-1">Corso di Podcasting: Dalla Concepimento alla Distribuzione</h4>
+                    <div class="d-flex align-iterms-center pt-1">
+                        <i class="fa-solid fa-star pe-2 pt-1" style="color:#E95228; font-size: 15px;"></i>
+                        <label style="color: #E95228;"> 4.9 <span style="color: #B5B6BA;">(1029)</span> </label>
+                        <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                        <label style="color: #62646A;">1.3 hours</label>
+                    </div>
+                    <h5 class="pt-2">by Jon Youshaei</h5>
+                    <p>World's top marketer by Forbes, Entrepreneur and
+                        Inc Magazines; Writer for Time Magazine with
+                        best-selling e-courses.</p>
+                    <h6>$69</h6>
+                </div>
+                <div class="col-md-4 courseBox">
+                    <img src="asset/images/courseImg4.png" width="100%" alt="courseImg4">
+                    <div class="d-flex pt-3">
+                        <a href="#">COURSE</a>
+                        <a class="ms-2" id="sellingBtb" href="#">Best Seller</a>
+                    </div>
+                    <h4 class="pt-1">Corso di Podcasting: Dalla Concepimento alla Distribuzione</h4>
+                    <div class="d-flex align-iterms-center pt-1">
+                        <i class="fa-solid fa-star pe-2 pt-1" style="color:#E95228; font-size: 15px;"></i>
+                        <label style="color: #E95228;"> 4.9 <span style="color: #B5B6BA;">(1029)</span> </label>
+                        <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                        <label style="color: #62646A;">1.3 hours</label>
+                    </div>
+                    <h5 class="pt-2">by Jon Youshaei</h5>
+                    <p>World's top marketer by Forbes, Entrepreneur and
+                        Inc Magazines; Writer for Time Magazine with
+                        best-selling e-courses.</p>
+                    <h6>$69</h6>
+                </div>
+                <div class="col-md-4 courseBox">
+                    <img src="asset/images/courseImg5.png" width="100%" alt="courseImg5">
+                    <div class="d-flex pt-3">
+                        <a href="#">COURSE</a>
+                    </div>
+                    <h4 class="pt-1">Videografia Professionale: Tecniche Avanzate di Ripresa e Montaggio</h4>
+                    <div class="d-flex align-iterms-center pt-1">
+                        <i class="fa-solid fa-star pe-2 pt-1" style="color:#E95228; font-size: 15px;"></i>
+                        <label style="color: #E95228;"> 4.9 <span style="color: #B5B6BA;">(1029)</span> </label>
+                        <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                        <label style="color: #62646A;">1.3 hours</label>
+                    </div>
+                    <h5 class="pt-2">by Rita Cidre</h5>
+                    <p>Renowned marketer, designer and storyteller with
+                        10+ years of experience.</p>
+                    <h6>$69</h6>
+                </div>
+                <div class="col-md-4 courseBox">
+                    <img src="asset/images/courseImg6.png" width="100%" alt="courseImg6">
+                    <div class="d-flex pt-3">
+                        <a href="#">COURSE</a>
+                    </div>
+                    <h4 class="pt-1">Corso di Podcasting: Dalla Concepimento alla Distribuzione</h4>
+                    <div class="d-flex align-iterms-center pt-1">
+                        <i class="fa-solid fa-star pe-2 pt-1" style="color:#E95228; font-size: 15px;"></i>
+                        <label style="color: #E95228;"> 4.9 <span style="color: #B5B6BA;">(1029)</span> </label>
+                        <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                        <label style="color: #62646A;">1.3 hours</label>
+                    </div>
+                    <h5 class="pt-2">by Jon Youshaei</h5>
+                    <p>World's top marketer by Forbes, Entrepreneur and
+                        Inc Magazines; Writer for Time Magazine with
+                        best-selling e-courses.</p>
+                    <h6>$69</h6>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- course section end -->
+
+    <!-- course about section start -->
+    <section>
+        <div class="courseAbout mb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 courseAboutBox">
+                        <img src="asset/images/courseImg7.png" alt="courseImg7">
+                        <h3 class="pt-3">Practical skills</h3>
+                        <p>Learn proven methods, processes, and best
+                            practices - and apply them to your work
+                            immediately.</p>
+                    </div>
+                    <div class="col-md-4 courseAboutBox">
+                        <img src="asset/images/courseImg8.png" alt="courseImg8">
+                        <h3 class="pt-3">Learn from the best</h3>
+                        <p>Courses tailored for your professional needs, led by
+                            handpicked, industry experts.</p>
+                    </div>
+                    <div class="col-md-4 courseAboutBox">
+                        <img src="asset/images/courseImg9.png" alt="courseImg9">
+                        <h3 class="pt-3">No subscription fees</h3>
+                        <p>Pay only for courses you want to take, no monthly
+                            fees. Know the exact cost upfront.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- course about section end -->
+
+    <!-- course testimonial section start -->
+    <section>
+        <div class="courseTestimonial mt-5">
+            <div class="container">
+                <div class="d-flex justify-content-between align-iterms-center">
+                    <div>
+                        <h2>Our Customer Feedback</h2>
+                        <p>Don’t take our word for it. Trust our customers</p>
+                    </div>
+                    <!-- <div class="d-flex">
+                        <button type="button" class="btn btn-outline-dark btn-sm testimonialBtn  carousel-control-prev" data-bs-target="#testimonialSlider" data-bs-slide="prev" ><i class="fa-solid fa-less-than"></i>Previous</button>
+                        <button type="button" class="btn btn-outline-dark testimonialBtn">Next<i class="fa-solid fa-greater-than"></i></button>
+                    </div> -->
+                </div>
+                <div id="testimonialSlider" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="testimonialBox pt-4">
+                                        <div class="d-flex justify-content-between">
+                                            <img src="asset/images/testimonialImg1.png" alt="testimonialImg1">
+                                            <div class="d-flex">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="pt-2">Floyd Miles</h3>
+                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="testimonialBox pt-4">
+                                        <div class="d-flex justify-content-between">
+                                            <img src="asset/images/testimonialImg2.png" alt="testimonialImg2">
+                                            <div class="d-flex">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="pt-2">Ronald Richards</h3>
+                                        <p>Ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="testimonialBox pt-4">
+                                        <div class="d-flex justify-content-between">
+                                            <img src="asset/images/testimonialImg3.png" alt="testimonialImg3">
+                                            <div class="d-flex">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="pt-2">Savannah Nguyen</h3>
+                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="testimonialBox pt-4">
+                                        <div class="d-flex justify-content-between">
+                                            <img src="asset/images/testimonialImg1.png" alt="testimonialImg1">
+                                            <div class="d-flex">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="pt-2">Floyd Miles</h3>
+                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="testimonialBox pt-4">
+                                        <div class="d-flex justify-content-between">
+                                            <img src="asset/images/testimonialImg2.png" alt="testimonialImg2">
+                                            <div class="d-flex">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="pt-2">Ronald Richards</h3>
+                                        <p>Ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="testimonialBox pt-4">
+                                        <div class="d-flex justify-content-between">
+                                            <img src="asset/images/testimonialImg3.png" alt="testimonialImg3">
+                                            <div class="d-flex">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="pt-2">Savannah Nguyen</h3>
+                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Add more carousel items as needed -->
+                    </div>
+                    <!-- <button class="carousel-control-prev bg-dark" type="button" data-bs-target="#testimonialSlider" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next bg-dark" type="button" data-bs-target="#testimonialSlider" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button> -->
+                    <ul class="carousel-indicators">
+                        <li data-bs-target="#testimonialSlider" data-bs-slide-to="0" class="active" style="color: #E95228;"></li>
+                        <li data-bs-target="#testimonialSlider" data-bs-slide-to="1"  style="color: #E95228;"></li>
+                        <li data-bs-target="#testimonialSlider" data-bs-slide-to="2"  style="color: #E95228;"></li>
+                    </ul>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+    <!-- course testimonial section end -->
+
+    <!-- footer section start -->
+    <section>
+        <div class="footer mb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img src="asset/images/logo.png" alt="logo">
+                        <p class="pt-2">Trace the musical heritage <br> of Emilia-Romagna</p>
+                        <div class="socialIcon ">
+                            <a href="#"><i class="fa-brands fa-facebook-f" id="facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mt-5">
+                        <h2>Resources</h2>
+                        <ul class="nav flex-column mb-auto">
+                            <li class="nav-item pt-3">
+                                <a href="#">
+                                    Download
+                                </a>
+                            </li>
+                            <li class="nav-item ">
+                                <a href="#">
+                                    Help Center
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Guide Book
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Courses
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 mt-5">
+                        <h2>Podcasts</h2>
+                        <ul class="nav flex-column mb-auto">
+                            <li class="nav-item pt-3">
+                                <a href="#">
+                                    Popular
+                                </a>
+                            </li>
+                            <li class="nav-item ">
+                                <a href="#">
+                                    Enterprice
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Customer Stories
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Instagram post
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-2 mt-5">
+                        <h2>Company</h2>
+                        <ul class="nav flex-column mb-auto">
+                            <li class="nav-item pt-3">
+                                <a href="#">
+                                    About
+                                </a>
+                            </li>
+                            <li class="nav-item ">
+                                <a href="#">
+                                    Success
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    App
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Information
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- footer section end -->
+
+
+</body>
+<script src="asset/js/bootstrap.js"></script>
+<script src="asset/js/bootstrap.min.js"></script>
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+<script>
+    var swiper = new Swiper('.swiper-container', {
+        slidesPerView: 3,
+        spaceBetween: 30,
+        loop: true,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+    });
+</script>
+
+
+</html>

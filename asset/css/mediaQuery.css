@@ -1,0 +1,60 @@
+@media (max-width: 768px) {
+    /* podcast section */
+
+    .podcastSection h2 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .podcastSection .podcastBox {
+        width: 30%;
+        justify-content: space-between;
+    }
+}
+
+
+@media (max-width: 425px) {
+
+    /* divider */
+    .divider {
+        margin-bottom: -10px;
+    }
+
+    .podcastSection h2 {
+        font-size: 22 px;
+    }
+
+    .podcastSection .podcastBox {
+        width: 49%;
+    }
+
+    .podcastSection .podcastBox h3 {
+        font-size: 11.32px;
+        line-height: 13.67px;
+    }
+
+    .podcastSection .podcastBox h4 {
+        font-size: 7.92px;
+        line-height: 9.56px;
+    }
+
+    .podcastSection .podcastBox p {
+        font-size: 5.66px;
+        line-height: 6.83px;
+    }
+
+    /* streaming section */
+    .streamingSection h2 {
+        text-align: center;
+        font-size: 22px;
+        line-height: 26.55px;
+        padding-left: 0px;
+        color: #E95228;
+    }
+
+    .streamingSection h3 {
+        font-size: 18px;
+        line-height: 21.73px;
+    }
+
+}

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="asset/css/bootstrap.css">
+    <link rel="stylesheet" href="asset/css/bootstrap.min.css">
+    <link rel="stylesheet" href="asset/css/style.css">
+    <link rel="stylesheet" href="asset/css/mediaQuery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>podemilia</title>
+</head>
+
+<body>
+    <!-- header section start-->
+    <section>
+        <div class="headerSection">
+            <div class="container-fluid">
+                <!-- Navbar -->
+                <nav class="navbar navbar-expand-lg navbar-light">
+                    <!-- Container wrapper -->
+                    <div class="container-fluid">
+                        <!-- Toggle button -->
+                        <button class="navbar-toggler" type="button" data-mdb-toggle="collapse"
+                            data-mdb-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <!-- Navbar brand -->
+                        <a class="navbar-brand" href="#"><img src="asset/images/logo.png" width="100%" alt=""></a>
+                        <!-- Icons -->
+                        <!-- Notifications -->
+                        <div class="d-flex mt-2 justify-content-between align-items-center navNotific">
+                            <a href="#"><i class="fa-regular fa-bell me-3"></i></a>
+                            <img src="asset/images/profilePic.png" alt="" width="50%">
+                        </div>
+                    </div>
+                    <!-- Container wrapper -->
+                </nav>
+                <!-- Navbar -->
+            </div>
+        </div>
+    </section>
+    <!-- header section end -->
+
+    <!-- view course section start -->
+    <section>
+        <div class="container">
+            <div class="row mt-5">
+                <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="#">Courses</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Cooking</li>
+                    </ol>
+                </nav>
+            </div>
+            <div class="viewCourse">
+                <div class="row justify-content-between">
+                    <div class="col-md-9 leftSide">
+                        <h2 class="pb-3">Corso di Cucina Italiana Tradizionale: Dai <br> Segreti della Nonna alle
+                            Delizie
+                            della Tavola
+                        </h2>
+                        <a href="#" class="coursePrice">$40</a>
+                        <div class="d-flex pt-2 align-items-center">
+                            <div class="d-flex pe-3">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span>4.9 (501 Reviews)</span>
+                        </div>
+                        <div class="row pt-3">
+                            <div class="viewCourseImg">
+                                <img src="asset/images/viewCourseImg1.png" width="100%" alt="viewCourseImg1">
+                                <img src="asset/images/viewCourseImg2.png" alt="viewCourseImg2" class="viewCourseImg2">
+                            </div>
+
+                            <div class="pt-5 d-flex ">
+                                <div>
+                                    <img src="asset/images/viewCourseImg3.png" alt="viewCourseImg3">
+                                </div>
+                                <div class="ps-3 pt-2">
+                                    <h3>By Oren Ben-Ami</h3>
+                                    <p>Professional Cheff</p>
+                                </div>
+                            </div>
+
+                            <div class="pt-5">
+                                <div class="d-flex justify-content-between align-iterms-center">
+                                    <div>
+                                        <h2>Course Description</h2>
+                                    </div>
+                                    <div class="d-flex">
+                                        <div>
+                                            <img src="asset/images/youtubeIconBlack.png" width="25%"
+                                                alt="youtubeIconBlack">
+                                            <span>23 Videos</span>
+                                        </div>
+                                        <div class="ps-2">
+                                            <img src="asset/images/clockIcon.png" alt="clockIcon">
+                                            <span>0.7 Hours</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p>Questo corso mira a introdurre gli studenti alla ricca tradizione culinaria italiana,
+                                    fornendo loro le competenze pratiche necessarie per preparare piatti tradizionali
+                                    italiani con autenticità e passione.</p>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-iterm-center pt-5">
+                                <div>
+                                    <button type="button" id="courseBtn" class="btn btn-danger">Guarda il corso</button>
+                                </div>
+                                <div class="d-flex align-iterm-center">
+                                    <span>Share on:</span>
+                                    <a href="#"><i class="fa-solid fa-envelope pt-1 ps-3"
+                                            style="color: #7A7D85;"></i></a>
+                                    <a href="#"><i class="fa-brands fa-whatsapp pt-1 ps-2"
+                                            style="color: #4ACB67;"></i></a>
+                                    <a href="#"><i class="fa-brands fa-facebook-messenger pt-1 ps-2"
+                                            style="color: #2196F3;"></i></a>
+                                    <a href="#"><i class="fa-brands fa-twitter pt-1 ps-2"
+                                            style="color: #03A9F4;"></i></a>
+                                    <a href="#"><i class="fa-brands fa-linkedin pt-1 ps-2"
+                                            style="color: #0077B7;"></i></a>
+                                </div>
+                            </div>
+
+                            <div class="pt-5">
+                                <h6>501 Reviews</h6>
+                                <div class="pt-2">
+                                    <div class="d-flex align-items-center pe-3">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <span class="ps-2">4.9</span>
+                                    </div>
+                                </div>
+                                <hr style="border: 0.98px solid #F3F3F3;">
+                                <div class="pt-2">
+                                    <div class="d-flex align-items-center pe-3">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <span class="ps-2 fw-bold">andelby .</span>
+                                    </div>
+                                    <p class="pt-2">A very interesting course that explains well what Cooking is and how
+                                        to best
+                                        create your dishes. Recommended for all Chefs especially those who want to give
+                                        their best!</p>
+                                </div>
+                                <hr style="border: 0.98px solid #F3F3F3;">
+                                <div class="pt-2">
+                                    <div class="d-flex align-items-center pe-3">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <span class="ps-2 fw-bold">Sonida Skenduli</span>
+                                    </div>
+                                    <p class="pt-2">Great and helpful course. Thank you!! :)</p>
+                                </div>
+                                <hr style="border: 0.98px solid #F3F3F3;">
+                                <div class="pt-2">
+                                    <div class="d-flex align-items-center pe-3">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <span class="ps-2 fw-bold">Ayesha khalid khalid</span>
+                                    </div>
+                                </div>
+                                <hr style="border: 0.98px solid #F3F3F3;">
+                                <div class="pt-2">
+                                    <div class="d-flex align-items-center pe-3">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <span class="ps-2 fw-bold">robgalvin .</span>
+                                    </div>
+                                    <p class="pt-2">Great course</p>
+                                </div>
+                                <hr style="border: 0.98px solid #F3F3F3;">
+                            </div>
+                            <div class="text-center">
+                                <button type="button" id="courseOutineBtn" class="">Carica di più</button>
+                            </div>
+                        </div>
+                        <div class="row mt-5">
+                            <div class="subCourseView">
+                                <h2>Altri corsi per te</h2>
+                                <div class="row justify-content-between mt-5">
+                                    <div class="col-md-4 courseBox">
+                                        <img src="asset/images/courseImg10.png" width="100%" alt="courseImg10">
+                                        <div class="d-flex pt-3">
+                                            <a href="#">COURSE</a>
+                                            <a class="ms-2" id="sellingBtb" href="#">Best Seller</a>
+                                        </div>
+                                        <h4 class="pt-1">Digital Marketing Fundamentals</h4>
+                                        <div class="d-flex align-iterms-center pt-1">
+                                            <i class="fa-solid fa-star pe-2 pt-1"
+                                                style="color:#E95228; font-size: 15px;"></i>
+                                            <label style="color: #E95228;"> 4.9 <span
+                                                    style="color: #B5B6BA;">(1029)</span> </label>
+                                            <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                                            <label style="color: #62646A;">1.3 hours</label>
+                                        </div>
+                                        <h5 class="pt-2">by Jon Youshaei</h5>
+                                        <p>Global marketing leader with 10+ years of
+                                            experience delivering double-digit growth in
+                                            revenue for Fortune 500 brands</p>
+                                        <h6>$41</h6>
+                                    </div>
+                                    <div class="col-md-4 courseBox">
+                                        <img src="asset/images/courseImg11.png" width="100%" alt="courseImg11">
+                                        <div class="d-flex pt-3">
+                                            <a href="#">COURSE</a>
+                                        </div>
+                                        <h4 class="pt-1">Email Marketing Fundamentals Using Mailchimp</h4>
+                                        <div class="d-flex align-iterms-center pt-1">
+                                            <i class="fa-solid fa-star pe-2 pt-1"
+                                                style="color:#E95228; font-size: 15px;"></i>
+                                            <label style="color: #E95228;"> 4.9 <span
+                                                    style="color: #B5B6BA;">(1029)</span> </label>
+                                            <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                                            <label style="color: #62646A;">1.3 hours</label>
+                                        </div>
+                                        <h5 class="pt-2">by Rita Cidre</h5>
+                                        <p>Expert digital, growth and product marketer;
+                                            recognized global educator and keynote
+                                            speaker.</p>
+                                        <h6>$69</h6>
+                                    </div>
+                                    <div class="col-md-4 courseBox">
+                                        <img src="asset/images/courseImg12.png" width="100%" alt="courseImg12">
+                                        <div class="d-flex pt-3">
+                                            <a href="#">COURSE</a>
+                                        </div>
+                                        <h4 class="pt-1">Digital Declutter: Organizing
+                                            Your Digital Life</h4>
+                                        <div class="d-flex align-iterms-center pt-1">
+                                            <i class="fa-solid fa-star pe-2 pt-1"
+                                                style="color:#E95228; font-size: 15px;"></i>
+                                            <label style="color: #E95228;"> 4.9 <span
+                                                    style="color: #B5B6BA;">(1029)</span> </label>
+                                            <i class="fa-regular fa-clock ps-2 pt-1 pe-1" style="color: #141615;"></i>
+                                            <label style="color: #62646A;">1.3 hours</label>
+                                        </div>
+                                        <h5 class="pt-2">by Jon Youshaei</h5>
+                                        <p>A serial entrepreneur who owns a 7-figure
+                                            media empire & mindful living coach and
+                                            expert, with experience in international</p>
+                                        <h6>$69</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 rightSide">
+                        <hr style="border: 3px solid #E95228;">
+                        <div class="ps-2 pe-2">
+                            <h2>$40</h2>
+                            <button type="button" id="courseBtn" class=" mt-3 w-100 btn btn-danger">Guarda il
+                                corso</button>
+                            <div class="pt-4">
+                                <div class="d-flex align-iterm-center">
+                                    <i class="fa-solid fa-certificate pt-1" style="color: #62646A;"></i>
+                                    <p class="ps-2">30-day money-back guarantee</p>
+                                    <i class="fa-solid fa-circle-info pt-1 ps-2" style="color: #62646A;"></i>
+                                </div>
+                                <div class="d-flex align-iterm-center">
+                                    <i class="fa-solid fa-infinity pt-1" style="color: #62646A;"></i>
+                                    <p class="ps-2">Unlimited access, anywhere, anytime</p>
+                                </div>
+                                <div class="d-flex align-iterm-center">
+                                    <i class="fa-regular fa-star pt-1" style="color: #62646A;"></i>
+                                    <p class="ps-2">Learn from hand-vetted instructors,
+                                        experts in their field</p>
+                                </div>
+                            </div>
+                            <div class="courseOutline mt-4">
+                                <h3>Outline del Corso:</h3>
+                                <h5>Settimana 1:</h5>
+                                <h4>Welcome</h4>
+                                <p>1. Welcome (0:34)</p>
+                                <h3 id="courseOutlineH2">Link to Important Articles</h3>
+                                <h5>Settimana 2:</h5>
+                                <h4>Antipasti e Insalate</h4>
+                                <p>2. Preparazione di antipasti classici come bruschette, insalata caprese, e crostini
+                                    misti (2:17)</p>
+                                <p>3. Tecniche di taglio e presentazione degli ingredienti (1:15)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5 viewCourseFaq">
+                    <h2 class="text-center">Frequently Asked Questions</h2>
+                    <div class="col-md-6">
+                        <div class="pt-5">
+                            <h3>What is freelancing?</h3>
+                            <p>Freelancing is a different way to work – one where you’re not employed by a particular
+                                company or tied to a particular job. As a freelancer, your working relationship with
+                                your
+                                customers could be ongoing or short-term. If you only want to work part-time, it's up to
+                                you. You don't have to quit your day job. You can work a few hours a week, or whatever
+                                your schedule allows you. Being a freelancer gives you the flexibility to work remotely,
+                                set your own hours, and work only on the projects you want.</p>
+                        </div>
+                        <div class="pt-2">
+                            <h3>What jobs can I do freelancing?</h3>
+                            <p>As a freelancer, you can do almost anything! Popular freelance jobs include writing,
+                                graphic design, website and app development, and Search Engine Optimization (SEO)
+                                services. So much work can be done remotely these days, and regardless of whether
+                                you do graphic design or sales and marketing, if you’re ready to put in the effort to
+                                make
+                                it work and you have the right skills for today’s market, you can succeed in almost any
+                                business or profession.</p>
+                        </div>
+                        <div class="pt-2">
+                            <h3>When should I start freelancing?</h3>
+                            <p>You can start freelancing at any time. Consider your skills and make sure that you have
+                                the right ones that customers are looking for today. Freelance because you have a
+                                passion for the work you want to do. If you succeed, the pay will follow! Stay up to
+                                date
+                                with current industry trends, and make sure you have a good network of friends and
+                                connections to help you get started.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="pt-5">
+                            <h3>How to become a freelancer online?</h3>
+                            <p>To become a successful freelancer online, first make sure you have the relevant skills to
+                                complete the tasks needed to succeed in today’s digital world. This could be anything
+                                from website design to writing a blog post to designing a logo. The increasing
+                                connectivity of today’s world means geographical barriers are no longer an obstacle,
+                                and that people can work from anywhere in the world. You can also join freelancing-
+                                related portals, and build your profile for each site.</p>
+                        </div>
+                        <div class="pt-2">
+                            <h3>Why is freelancing so popular?</h3>
+                            <p>Freelancing accounts for nearly one-third of the U.S. workforce. People want more
+                                flexibility in the projects they work on, who they work with, and when they work. This
+                                ability to earn income through a variety of sources and arrangements is becoming more
+                                and more popular. Some are completely leaving traditional jobs for a more flexible
+                                schedule, and others are keeping the security of a permanent position while freelancing
+                                on the side. Either way, the trend is clear: freelancing is on the rise.</p>
+                        </div>
+                        <div class="pt-2">
+                            <h3>Can I make good money on Fiverr?</h3>
+                            <p>Yes! First, make sure that your Gig description is clear and offers the right content to
+                                attract customers. Describe what you offer, price your Gigs based on comparable
+                                marketplace Gigs, and offer Gig packages and custom offers so that your customers
+                                know exactly what it is that you have to offer. You can also promote your Gigs outside
+                                of
+                                Fiverr – through social media and other means. Fiverr has led the way for so many to
+                                achieve huge success…you can be next!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- view course section end -->
+
+    <!-- footer section start -->
+    <section>
+        <div class="footer mb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img src="asset/images/logo.png" alt="logo">
+                        <p class="pt-2">Trace the musical heritage <br> of Emilia-Romagna</p>
+                        <div class="socialIcon ">
+                            <a href="#"><i class="fa-brands fa-facebook-f" id="facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mt-5">
+                        <h2>Resources</h2>
+                        <ul class="nav flex-column mb-auto">
+                            <li class="nav-item pt-3">
+                                <a href="#">
+                                    Download
+                                </a>
+                            </li>
+                            <li class="nav-item ">
+                                <a href="#">
+                                    Help Center
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Guide Book
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Courses
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 mt-5">
+                        <h2>Podcasts</h2>
+                        <ul class="nav flex-column mb-auto">
+                            <li class="nav-item pt-3">
+                                <a href="#">
+                                    Popular
+                                </a>
+                            </li>
+                            <li class="nav-item ">
+                                <a href="#">
+                                    Enterprice
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Customer Stories
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Instagram post
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-2 mt-5">
+                        <h2>Company</h2>
+                        <ul class="nav flex-column mb-auto">
+                            <li class="nav-item pt-3">
+                                <a href="#">
+                                    About
+                                </a>
+                            </li>
+                            <li class="nav-item ">
+                                <a href="#">
+                                    Success
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    App
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    Information
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- footer section end -->
+
+
+</body>
+<script src="asset/js/bootstrap.js"></script>
+<script src="asset/js/bootstrap.min.js"></script>
+
+</html>
